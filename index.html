@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Watch Now</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- VIDEO -->
+  <div class="video-box" onclick="goAffiliate()">
+    <video autoplay muted loop>
+      <source src="video.mp4" type="video/mp4">
+    </video>
+
+    <!-- Overlay -->
+    <div class="overlay">
+      <div class="rec">? REC</div>
+      <div class="live">LIVE</div>
+
+      <div class="center-box">
+        <div class="play">?</div>
+        <p>Tap to watch full video</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- INFO -->
+  <div class="info">
+    <h3>Watch the full video before it's removed</h3>
+    <p>Limited access. Click below to continue.</p>
+
+    <button onclick="goAffiliate()">CONTINUE</button>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
